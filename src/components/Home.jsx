@@ -2,7 +2,7 @@ import { Download, Mail, Code, Server, Database, BarChart3, Linkedin, Github, In
 import { useRouter } from '../router.jsx';
 import Cubes from "./Cubes";
 import Shuffle from "./Shuffletext";
-import TextType from "./Texttype";
+import TextType from "./TextType";
 
 export default function Home() {
   const { navigate } = useRouter();
