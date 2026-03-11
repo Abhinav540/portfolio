@@ -51,6 +51,7 @@ export default function Projects() {
       description: 'A personal portfolio website built with React, Vite, Tailwind CSS, and Framer Motion with a smooth scroll effect and a responsive design',
       tech: ['React', 'Vite', 'Tailwind CSS', 'Framer Motion'],
       image: portfolio,
+      github: 'https://github.com/Abhinav540/portfolio',
      
   }
   ];
