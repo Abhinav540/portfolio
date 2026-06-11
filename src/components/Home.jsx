@@ -1,5 +1,5 @@
 import { Download, Mail, Code, Server, Database, BarChart3, Linkedin, Github, Instagram } from 'lucide-react';
-import { useRouter } from '../router.jsx';
+import { useRouter } from '../routerContext.js';
 import Cubes from "./Cubes";
 import Shuffle from "./Shuffletext";
 import TextType from "./TextType";

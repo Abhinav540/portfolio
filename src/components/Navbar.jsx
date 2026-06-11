@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Download, Menu, X } from 'lucide-react';
-import { useRouter } from '../router.jsx';
+import { useRouter } from '../routerContext.js';
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);

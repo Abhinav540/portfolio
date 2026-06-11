@@ -5,8 +5,17 @@ import movieWatchlist from "../assets/Moviewatchlist.png";
 import dressCode from "../assets/Dresscode.png";
 import todoList from "../assets/Todo.png";
 import portfolio from "../assets/Portfolio.png";
+import fresherAssist from "../assets/FresherAssist.png";
 export default function Projects() {
   const projects = [
+    {
+      title: 'Fresher Assist',
+      description: 'A career launch platform with focused workspaces for students, companies, and colleges to discover internships, post openings, and coordinate applications.',
+      tech: ['React', 'Vite', 'Tailwind CSS', 'Responsive UI'],
+      image: fresherAssist,
+      github: 'https://github.com/Abhinav540/Fresher-Assistant',
+      live: 'https://fresherassist.com/'
+    },
     {
       title: 'Ethical AI for Recruitment',
       description: 'AI-powered recruitment system with resume screening, face/voice recognition, and sentiment analysis to reduce biases and improve candidate selection.',
@@ -82,14 +91,18 @@ export default function Projects() {
                 </div>
 
                 <div className="flex space-x-4">
-                  <a href={project.github} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center space-x-2 bg-gray-800 hover:bg-gray-700 px-4 py-3 rounded-lg transition-all flex-1 border border-gray-700 hover:border-yellow-400">
-                    <Github size={20} />
-                    <span>Code</span>
-                  </a>
-                  <a href={project.live} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center space-x-2 bg-yellow-400 hover:bg-yellow-300 text-black px-4 py-3 rounded-lg transition-all flex-1 font-semibold">
-                    <ExternalLink size={20} />
-                    <span>Live</span>
-                  </a>
+                  {project.github && (
+                    <a href={project.github} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center space-x-2 bg-gray-800 hover:bg-gray-700 px-4 py-3 rounded-lg transition-all flex-1 border border-gray-700 hover:border-yellow-400">
+                      <Github size={20} />
+                      <span>Code</span>
+                    </a>
+                  )}
+                  {project.live && (
+                    <a href={project.live} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center space-x-2 bg-yellow-400 hover:bg-yellow-300 text-black px-4 py-3 rounded-lg transition-all flex-1 font-semibold">
+                      <ExternalLink size={20} />
+                      <span>Live</span>
+                    </a>
+                  )}
                 </div>
               </div>
             </div>

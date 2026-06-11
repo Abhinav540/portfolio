@@ -1,6 +1,5 @@
-import { createContext, useContext, useState } from 'react';
-
-const RouterContext = createContext();
+import { useState } from 'react';
+import { RouterContext } from './routerContext.js';
 
 export function Router({ children }) {
   const [currentPath, setCurrentPath] = useState('/');
@@ -15,10 +14,6 @@ export function Router({ children }) {
       {children}
     </RouterContext.Provider>
   );
-}
-
-export function useRouter() {
-  return useContext(RouterContext);
 }
 
 
